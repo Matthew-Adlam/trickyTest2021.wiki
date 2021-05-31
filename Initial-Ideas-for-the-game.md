@@ -17,3 +17,7 @@ Difficulties - initial thoughts:
 * Easy - any 5 levels and more lives
 * Medium - any 7 levels and normal lives
 * Hard - any 9-10 levels and one life
+
+Initial Drawing:
+
+## [Initial Drawing](https://docs.google.com/drawings/d/1SEoxqqHKtD_8HlFV3Qhl3qaOXpzQnXxlbE-P5sv4xzk/edit?usp=sharing)
