@@ -18,6 +18,7 @@ Difficulties - initial thoughts:
 * Medium - any 7 levels and normal lives
 * Hard - any 9-10 levels and one life
 
-Initial Drawing:
 
 ## [Initial Drawing](https://docs.google.com/drawings/d/1SEoxqqHKtD_8HlFV3Qhl3qaOXpzQnXxlbE-P5sv4xzk/edit?usp=sharing)
+
+This is the initial drawing for the main website UI. This was drawn on the day I started the website.
