@@ -8,7 +8,7 @@ The initial drawing
 
 ### [High Scores Recording](https://drive.google.com/file/d/1KbaghntJLoS6bdqvMJU9R_F6g4RTG-6s/view)
 
-This demonstrated how my high score system works, in which the player John aimed to get into the top 10 for easy difficulty, and they did.
+This demonstrated how my high score system works, in which the player John(played by me) aimed to get into the top 10 for easy difficulty, and they did.
 
 ### [Quality Of Life Features/Requirements Recording](https://drive.google.com/file/d/1is3GjcpU6MjmrvEHEqkBlH1WSsraKFlh/view)
 
