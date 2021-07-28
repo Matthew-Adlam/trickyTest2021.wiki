@@ -2,9 +2,11 @@
 
 ## Intellectual Property
 
-All images used in this game are royalty free or made/taken by me. These images were retrieved using the 'creative commons licenses' on google images search, which means that I can use those images without violating any copyright laws or breaking any rules. To build the game, I used windows visual studio 2019, which I am licensed to use. This game idea is not original, the idea for a 'tricky test' or an 'impossible quiz' is used in various games across various platforms. The main inspirations for this game were the mobile game 'Tricky Test 2™: Genius Brain' and the 'The Impossible Quiz - Genius & Tricky Trivia Game'. To allow for this, I have credited both games at several points through my documentation. I also built [my scratch project](https://scratch.mit.edu/projects/144522644/) in year 9 off these ideas, but it was in year 9, and my programming skills have advanced since that point(but my originality and ideas have not, clearly!)
+All images used in this game are royalty free or made/taken by me. These images were retrieved using the 'creative commons licenses' on google images search, which means that I can use those images without violating any copyright laws or breaking any rules. To build the game, I used windows visual studio 2019, which I am licensed to use, and GitHub and ZenHub for the documentation, which is free to use. Some of the images I also created myself using Google Drawings. This game idea is not original, the idea for a 'tricky test' or an 'impossible quiz' is used in various games across various platforms. The main inspirations for this game were the mobile game 'Tricky Test 2™: Genius Brain' and the 'The Impossible Quiz - Genius & Tricky Trivia Game'. To allow for this, I have credited both games at several points through my documentation. I also built [my scratch project](https://scratch.mit.edu/projects/144522644/) in year 9 off these ideas, but it was in year 9, and my programming skills have advanced since that point(but my originality and ideas have not, clearly!)
 
 ## Functionality
+
+
 
 ## Usability
 
@@ -12,6 +14,10 @@ error correction w back buttons
 
 ## Privacy
 
-## Social
+## Ethical/Social
+
+I do not believe that my game misrepresents any social group(race, gender, etc.). I did not put anything in my game with the intention to harm or offend anyone or any social group in any way. There is a risk that someone could insert a potentially offensive username and get on the high score board for any or all difficulties. To counter this, I will monitor the high score board and delete any entries that are offensive(by modifying the text file manually). The alternative to this would be to add a name filter, but that is impractical for two reasons: it could prevent people making non-offensive usernames with similar text, and this would be largely impractical to code, and it is very easy to find ways around filters anyway(by misspelling words etc.). 
 
 ## End User
+
+My goal for this game was for users to have a go at my game, and test their critical thinking and brainpower, and try to beat the game(complete all levels) as fast as they could. The goal for the user really depends on what they want to get out of the game, whether it is to get as far as they can, beat every level, get on the high score board or get the top score on the high score board. Personally, I feel that the game met that goal. The user can complete any goal they want within the game, that they personally set for themselves, like the ones I stated above. 
