@@ -6,7 +6,7 @@
 
 [Changes](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Changes) Some of the changes made to this repository, with some explanations and images.
 
-[Commits](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Commits)
+[Commits](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Commits) The commits made to this repository.
 
 [Initial Ideas](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Initial-Ideas-for-the-game) The initial ideas for this project.
 
