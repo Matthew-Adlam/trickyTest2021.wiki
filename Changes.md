@@ -6,7 +6,7 @@ These are some of the changes for this game - with some images and explanations
 
 One user found a bug with the scores, that I was not properly resetting them after each round. I fixed this change, by setting the score to 0 upon game start(which for some reason I forgot to do earlier). 
 
-Another first time user said that the intervals of the score timer were too fast(i.e. the user is not scoring enough points). I fixed this by changing the scoreTimer intervals to be higher.
+Another first time user said that the intervals of the score timer were too fast(i.e. the user is not scoring enough points). I fixed this by changing the scoreTimer intervals to be higher. I go into more detail about this below in the scoreTimer intervals.
 
 ## Use of public void functions
 
