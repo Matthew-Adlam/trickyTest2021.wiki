@@ -10,7 +10,13 @@ The implementation of back buttons into my game allows the user to correct error
 
 The conventions used in this game are not symbols, but words. The words I used are representative of what the function actually preforms - e.g. the instruction button gives the user the instructions, the High Scores button gives the option to display the high scores. 
 
+Clear message boxes are displayed to the user when they select an option, eg select a difficulty. This informs the user of the decision they made, and thus allowing them to continue or correct their decision with this information.
+
 ## Future Proofing
+
+The most updating function in my game is the high scores. The high scores update every time a user gets on the high scores board(i.e. beats the 10th highest score for the respective difficulty. This can go on for a long while, which can keep people interested in the game. 
+
+The game can be updated fairly easily, by adding more levels at the end. This would increase the maximum potential score that the user can get, and keep more interest in the game. 
 
 ## Ethical/Social
 
