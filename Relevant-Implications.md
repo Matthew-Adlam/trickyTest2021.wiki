@@ -4,15 +4,13 @@
 
 All images used in this game are royalty free or made/taken by me. These images were retrieved using the 'creative commons licenses' on google images search, which means that I can use those images without violating any copyright laws or breaking any rules. To build the game, I used windows visual studio 2019, which I am licensed to use, and GitHub and ZenHub for the documentation, which is free to use. Some of the images I also created myself using Google Drawings. This game idea is not original, the idea for a 'tricky test' or an 'impossible quiz' is used in various games across various platforms. The main inspirations for this game were the mobile game 'Tricky Test 2™: Genius Brain' and the 'The Impossible Quiz - Genius & Tricky Trivia Game'. To allow for this, I have credited both games at several points through my documentation. I also built [my scratch project](https://scratch.mit.edu/projects/144522644/) in year 9 off these ideas, but it was in year 9, and my programming skills have advanced since that point(but my originality and ideas have not, clearly!)
 
-## Functionality
-
-
-
 ## Usability
 
-error correction w back buttons
+The implementation of back buttons into my game allows the user to correct errors. For example, if the user selects the incorrect difficulty, they can click the back button and it will return the user to the difficulty screen to select the correct difficulty. These back buttons are present wherever they are applicable. The in game menu strip also has an Exit Game option(with shortcut Ctrl + E) to exit the game if they accidentally entered the game, and both the Exit Game menu strip item and Exit Game button has a dialog that appears confirming the user's choice to exit the game/application.
 
-## Privacy
+The conventions used in this game are not symbols, but words. The words I used are representative of what the function actually preforms - e.g. the instruction button gives the user the instructions, the High Scores button gives the option to display the high scores. 
+
+## Future Proofing
 
 ## Ethical/Social
 
@@ -20,4 +18,4 @@ I do not believe that my game misrepresents any social group(race, gender, etc.)
 
 ## End User
 
-My goal for this game was for users to have a go at my game, and test their critical thinking and brainpower, and try to beat the game(complete all levels) as fast as they could. The goal for the user really depends on what they want to get out of the game, whether it is to get as far as they can, beat every level, get on the high score board or get the top score on the high score board. Personally, I feel that the game met that goal. The user can complete any goal they want within the game, that they personally set for themselves, like the ones I stated above. I also had some users test my game, and there was mostly positive feedback, although the things that they recommended to change/bugs they found are listed on the [Changes](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Changes) page.
+My goal for this game was for users to have a go at my game, and test their critical thinking and brainpower, and try to beat the game(complete all levels) as fast as they could. The goal for the user really depends on what they want to get out of the game, whether it is to get as far as they can, beat every level, get on the high score board or get the top score on the high score board. Personally, I feel that the game met that goal. The user can complete any goal they want within the game, that they personally set for themselves, like the ones I stated above. I also had some users test my game, and there was mostly positive feedback, although the things that they recommended to change/bugs they found are listed on the [Changes](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Changes) page. 
