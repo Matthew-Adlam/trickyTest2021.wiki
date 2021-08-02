@@ -22,6 +22,11 @@ The game can be updated fairly easily, by adding more levels at the end. This wo
 
 I do not believe that my game misrepresents any social group(race, gender, etc.). I did not put anything in my game with the intention to harm or offend anyone or any social group in any way. There is a risk that someone could insert a potentially offensive username and get on the high score board for any or all difficulties. To counter this, I will monitor the high score board and delete any entries that are offensive(by modifying the text file manually). The alternative to this would be to add a name filter, but that is impractical for two reasons: it could prevent people making non-offensive usernames with similar text, and this would be largely impractical to code, and it is very easy to find ways around filters anyway(by misspelling words etc.). 
 
+## Privacy/Ethical
+
+I do not believe that there is anything in my game that would cause users harm or exploit information. The only information that the user inputs into the game is a username, which can be any name they want. Someone named 'Sam' does not have to put their name as Sam, but they can if they want to. In the case of a security leak/breach, no real damage will be done to any user, as hackers or those with bad intentions can't do anything with a name that may or may not be the users real name. The score is not inputted by the user, and would do no damage to the user in case of a leak/breach. 
+
+
 ## End User
 
 My goal for this game was for users to have a go at my game, and test their critical thinking and brainpower, and try to beat the game(complete all levels) as fast as they could. The goal for the user really depends on what they want to get out of the game, whether it is to get as far as they can, beat every level, get on the high score board or get the top score on the high score board. Personally, I feel that the game met that goal. The user can complete any goal they want within the game, that they personally set for themselves, like the ones I stated above. I also had some users test my game, and there was mostly positive feedback, although the things that they recommended to change/bugs they found are listed on the [Changes](https://github.com/Matthew-Adlam/trickyTest2021/wiki/Changes) page. 
