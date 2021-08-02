@@ -14,9 +14,9 @@ Clear message boxes are displayed to the user when they select an option, eg sel
 
 ## Future Proofing
 
-The most updating function in my game is the high scores. The high scores update every time a user gets on the high scores board(i.e. beats the 10th highest score for the respective difficulty. This can go on for a long while, which can keep people interested in the game. 
+The most updating function in my game is the high scores. The high scores update every time a user gets on the high scores board(i.e. beats the 10th highest score for the respective difficulty). This can go on for a long while, which can keep people interested in the game. 
 
-The game can be updated fairly easily, by adding more levels at the end. This would increase the maximum potential score that the user can get, and keep more interest in the game. 
+The game can be updated fairly easily, by adding more levels at the end. This would increase the maximum potential score that the user can get, and keep more interest in the game, as updates and adding new content is what keeps interest and popularity among games. 
 
 ## Ethical/Social
 
