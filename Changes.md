@@ -29,14 +29,23 @@ Difficulty level is a huge part of this game, as it allows the user to have a ha
 ![High Score Difficulty Screen](https://user-images.githubusercontent.com/25237716/128254037-b64c05bd-b6fa-444e-801b-6912ac1910c5.JPG)
 
 
-The high scores for the selected difficulty(Easy):
+The high scores for easy(top left), medium(top right) and hard(as of 05/08):
 
 ![Capture1](https://user-images.githubusercontent.com/25237716/128254293-0a77d073-da46-4e9d-a82e-903c1407333b.JPG)
+![Capture5](https://user-images.githubusercontent.com/25237716/128257969-4e7ecbfb-932d-45bd-aaae-32c08a69864f.JPG)
+![Capture4](https://user-images.githubusercontent.com/25237716/128257846-c4c7578b-6ddf-4d94-a29c-990f7f149171.JPG)
+
 
 ## In game menu strip - with shortcut keys
 
-I made an in game menu strip, which features three things: hints(explained below), pause game function and exit game function. The pause game function pauses the game, with shortcut keys Ctrl + P(this has the same effect as going into the menu strip and clicking Pause Game), which pauses the score timer, until the user clicks OK to unpause. This can give the user a break from the game, or if they need to do anything in the middle of playing the game, they have the option to pause and come back, without score penalty. The Exit Game function exits the game, and shows the main menu(home screen), with shortcut keys Ctrl + E(this has the same effect as going into the menu strip and clicking Exit Game). A confirm dialog pops up, asking if the user wants to exit the game, and if the response is yes, the user is redirected back to the main menu(home screen). 
+I made an in game menu strip, which features three things: hints(explained below), pause game function and exit game function. The pause game function pauses the game, with shortcut keys Ctrl + P(this has the same effect as going into the menu strip and clicking Pause Game), which pauses the score timer, until the user clicks OK to unpause. This can give the user a break from the game, or if they need to do anything in the middle of playing the game, they have the option to pause and come back, without score penalty. The Exit Game function exits the game, and shows the main menu(home screen), with shortcut keys Ctrl + E(this has the same effect as going into the menu strip and clicking Exit Game). A confirm dialog pops up, asking if the user wants to exit the game, and if the response is yes, the user is redirected back to the main menu(home screen). Below are the images of the menu strip(left), the pause game dialog, and the exit game dialog.
 
-
+![Screenshot (3)](https://user-images.githubusercontent.com/25237716/128257345-2b0b1fd8-627d-4edb-a791-cc7c3a5c26dc.png)
+![Capture2](https://user-images.githubusercontent.com/25237716/128257633-ee43076d-734f-44be-b9e4-5fe0c5e372cd.JPG)
+![Capture3](https://user-images.githubusercontent.com/25237716/128257643-9542db12-6d4f-4a67-b6c5-6f65f5c2e89e.JPG)
 
 ## Hints
+
+Adding hints was a part of my game that I felt was necessary. Some people may have never encountered this kind of logic that is present in my game, and it might take them a couple of levels to get used to it, or they might need a hint. My hints give the user a moderate hint that will give them a step in the right direction. The amount of hints that a user gets depends on their difficulty: Easy gets 3 hints, Medium gets 2, and Hard gets 1. The hints can be found in the menu strip alongside Pause Game and Exit Game, and can be accessed with shortcut keys Ctrl + H (this has the same effect as going into the menu strip and clicking Hint). Below is the hint for level 1, as an example:
+
+![Capture6](https://user-images.githubusercontent.com/25237716/128259042-92ba837e-53e5-4cdf-b6a4-b21f7b16e15f.JPG)
