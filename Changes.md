@@ -46,6 +46,8 @@ I made an in game menu strip, which features three things: hints(explained below
 
 ## Hints
 
-Adding hints was a part of my game that I felt was necessary. Some people may have never encountered this kind of logic that is present in my game, and it might take them a couple of levels to get used to it, or they might need a hint. My hints give the user a moderate hint that will give them a step in the right direction. The amount of hints that a user gets depends on their difficulty: Easy gets 3 hints, Medium gets 2, and Hard gets 1. The hints can be found in the menu strip alongside Pause Game and Exit Game, and can be accessed with shortcut keys Ctrl + H (this has the same effect as going into the menu strip and clicking Hint). Below is the hint for level 1, as an example:
+Adding hints was a part of my game that I felt was necessary. Some people may have never encountered this kind of logic that is present in my game, and it might take them a couple of levels to get used to it, or they might need a hint. The hints can also help keep interest in the game, as some people tend to quit when it gets too hard, and my hints will help motivate people to continue. My hints give the user a moderate hint that will give them a step in the right direction. The amount of hints that a user gets depends on their difficulty: Easy gets 3 hints, Medium gets 2, and Hard gets 1. The hints can be found in the menu strip alongside Pause Game and Exit Game, and can be accessed with shortcut keys Ctrl + H (this has the same effect as going into the menu strip and clicking Hint). Below is the hint for level 1, as an example:
 
 ![Capture6](https://user-images.githubusercontent.com/25237716/128259042-92ba837e-53e5-4cdf-b6a4-b21f7b16e15f.JPG)
+
+## 
