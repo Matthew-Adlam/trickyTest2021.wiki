@@ -4,15 +4,15 @@ These are some of the changes for this game - with some images and explanations
 
 ## Changes because of User Testing
 
-One user found a bug with the scores, that I was not properly resetting them after each round. I fixed this change, by setting the score to 0 upon game start(which for some reason I forgot to do earlier). This bug caused the user to get ridiculously high scores that would not normally be possible, by playing the game again and again without closing the application.
+One user found a bug with the scores, that I was not properly resetting them after each round. I fixed this change, by setting the score to 0 upon game start(which for some reason I forgot to do earlier). This bug caused the user to get ridiculously high scores that would not normally be possible, by playing the game again and again without closing the application. 
 
 Another first time user said that the intervals of the score timer were too fast(i.e. the user is not scoring enough points). I fixed this by changing the scoreTimer intervals to be higher. I go into more detail about this below in the scoreTimer intervals, which is an important set of changes for this project.
 
-## Use of public void functions and classes to reduce clutter
-
-reduce clutter in code
-
 ## Levels and Level Ideas
+
+One of my main struggles when creating this game was to make levels that were easy to implement, easy to play and fit with the theme. As such, a decent portion of my levels are text box input. My initial level 1 was a level which required the user to not touch the colour blue, but filled most of the screen up with the colour blue. The solution was to move the mouse around the outside of the game screen and across to the other side, and click the button to beat the level. The level was buggy, and new users said that the level was too hard to understand, and subsequently not appropriate for the first level, so I removed it. 
+
+Some of my levels were based off the Tricky Test game(the one mentioned in the Relevant Implications page), namely levels 1 and 7. All of my other levels were original ideas of mine. 
 
 ## scoreTimer intervals(scoring)
 
@@ -21,6 +21,8 @@ The interval means that for every interval, the points the user can earn decreas
 30 milliseconds for level 1, 35ms for levels 2,3 and 4, 20ms for level 5(after the text box appears), and 32ms for levels 6 and 7. 
 
 Based on user feedback(on 27/07), I decided to make the intervals slower(higher number of milliseconds). I made levels 1,2 and 3 35ms, level 4 38ms, level 6 34ms, and level 7 28ms. I decreased the intervals for levels 6 and 7 because it is supposed to be progressively harder based on level. I also kept the level 5 interval low as the user is supposed to remember/recognize how many pink circles were on the screen, prior to the message appearing. At this point, only up to level 7 was coded.
+
+When I created levels 8 and 9, I decided that since they were higher up levels, they should be faster intervals, because it is supposed to be progressively harder based on level. I made level 8 24ms, and level 9 20ms.
 
 ## Adding different high score lists based on difficulty
 
@@ -50,4 +52,8 @@ Adding hints was a part of my game that I felt was necessary. Some people may ha
 
 ![Capture6](https://user-images.githubusercontent.com/25237716/128259042-92ba837e-53e5-4cdf-b6a4-b21f7b16e15f.JPG)
 
-## 
+## Adding a background animation
+
+Adding a background animation on the home page or high score screens was a cool little side project I did, which just adds something else to captivate interest. The animation creates small circles of varying sizes and colours. An example of what this animation can create is shown below:
+
+![Capture7](https://user-images.githubusercontent.com/25237716/128274491-9a37d1bd-8275-4f37-9718-a0391a42b99d.JPG)
