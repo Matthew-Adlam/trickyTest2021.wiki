@@ -22,7 +22,7 @@ The interval means that for every interval, the points the user can earn decreas
 
 Based on user feedback(on 27/07), I decided to make the intervals slower(higher number of milliseconds). I made levels 1,2 and 3 35ms, level 4 38ms, level 6 34ms, and level 7 28ms. I decreased the intervals for levels 6 and 7 because it is supposed to be progressively harder based on level. I also kept the level 5 interval low as the user is supposed to remember/recognize how many pink circles were on the screen, prior to the message appearing. At this point, only up to level 7 was coded.
 
-When I created levels 8 and 9, I decided that since they were higher up levels, they should be faster intervals, because it is supposed to be progressively harder based on level. I made level 8 24ms, and level 9 20ms.
+When I created levels 8,9 and 10, I decided that since they were higher up levels, they should be faster intervals, because it is supposed to be progressively harder based on level. I made level 8 24ms, level 9 20ms and level 10 18ms.
 
 ## Adding different high score lists based on difficulty
 
