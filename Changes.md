@@ -40,9 +40,9 @@ The high scores for easy(top left), medium(top right) and hard(as of 05/08):
 
 ## In game menu strip - with shortcut keys
 
-I made an in game menu strip, which features three things: hints(explained below), pause game function and exit game function. The pause game function pauses the game, with shortcut keys Ctrl + P(this has the same effect as going into the menu strip and clicking Pause Game), which pauses the score timer, until the user clicks OK to unpause. This can give the user a break from the game, or if they need to do anything in the middle of playing the game, they have the option to pause and come back, without score penalty. The Exit Game function exits the game, and shows the main menu(home screen), with shortcut keys Ctrl + E(this has the same effect as going into the menu strip and clicking Exit Game). A confirm dialog pops up, asking if the user wants to exit the game, and if the response is yes, the user is redirected back to the main menu(home screen). Below are the images of the menu strip(left), the pause game dialog, and the exit game dialog.
+I made an in game menu strip, which features four things: hints(explained below), bypasses(also explained below), pause game function and exit game function. The pause game function pauses the game, with shortcut keys Ctrl + P(this has the same effect as going into the menu strip and clicking Pause Game), which pauses the score timer, until the user clicks OK to unpause. This can give the user a break from the game, or if they need to do anything in the middle of playing the game, they have the option to pause and come back, without score penalty. The Exit Game function exits the game, and shows the main menu(home screen), with shortcut keys Ctrl + E(this has the same effect as going into the menu strip and clicking Exit Game). A confirm dialog pops up, asking if the user wants to exit the game, and if the response is yes, the user is redirected back to the main menu(home screen). Below are the images of the menu strip(left), the pause game dialog, and the exit game dialog.
 
-![Screenshot (3)](https://user-images.githubusercontent.com/25237716/128257345-2b0b1fd8-627d-4edb-a791-cc7c3a5c26dc.png)
+![Screenshot (5)](https://user-images.githubusercontent.com/25237716/128457178-b85b4714-8c82-4ae0-89ec-e0cedd83ff12.png)
 ![Capture2](https://user-images.githubusercontent.com/25237716/128257633-ee43076d-734f-44be-b9e4-5fe0c5e372cd.JPG)
 ![Capture3](https://user-images.githubusercontent.com/25237716/128257643-9542db12-6d4f-4a67-b6c5-6f65f5c2e89e.JPG)
 
@@ -51,6 +51,12 @@ I made an in game menu strip, which features three things: hints(explained below
 Adding hints was a part of my game that I felt was necessary. Some people may have never encountered this kind of logic that is present in my game, and it might take them a couple of levels to get used to it, or they might need a hint. The hints can also help keep interest in the game, as some people tend to quit when it gets too hard, and my hints will help motivate people to continue. My hints give the user a moderate hint that will give them a step in the right direction. The amount of hints that a user gets depends on their difficulty: Easy gets 3 hints, Medium gets 2, and Hard gets 1. The hints can be found in the menu strip alongside Pause Game and Exit Game, and can be accessed with shortcut keys Ctrl + H (this has the same effect as going into the menu strip and clicking Hint). Below is the hint for level 1, as an example:
 
 ![Capture6](https://user-images.githubusercontent.com/25237716/128259042-92ba837e-53e5-4cdf-b6a4-b21f7b16e15f.JPG)
+
+## Bypasses
+
+Adding bypasses was a decision that I considered for a while. A level bypass skips the entire level and moves on to the next one. This was a feature that I thought could be abused, but due to the some of the logic in the game, as I explain above in the Hints section, I decided to add it, but due to the fact that it could be abused to some degree(players not even playing the game, just bypassing levels), I added restrictions that it can only be used once, and can only be used on Easy difficulty. Players on Easy will receive one bypass, where players on Medium or Hard will not receive any. Below is the bypass being used:
+
+![Capture](https://user-images.githubusercontent.com/25237716/128457705-8cafa8da-3bcb-401d-a5d0-50d94bdd1c74.JPG)
 
 ## Adding a background animation
 
