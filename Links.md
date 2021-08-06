@@ -21,3 +21,11 @@ These quality of life features/requirements are either implemented to improve th
 * Hints
 * Pause Game
 * Exit Game
+
+### [Full Game Recording #1 - User doesn't complete the full game](https://drive.google.com/file/d/1R1-vVr25y38hNq9ReE2SJKJzj-h9Va2T/view)
+
+This is a start to finish recording of a user playing the game, and not completing the full game. However, most of the game's features were displayed in this recording.
+
+### [Full Game Recording #2 - User completes full game and gets on high score board](https://drive.google.com/file/d/1ptPw3oniMuBqEarRBPSlCDsLkVDkERHp/view)
+
+This is a start to finish recording of that same user, after a few tries, completing the full game and getting on the high score board. 
