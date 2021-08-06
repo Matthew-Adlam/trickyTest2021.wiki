@@ -54,6 +54,12 @@ Adding hints was a part of my game that I felt was necessary. Some people may ha
 
 ## Adding a background animation
 
-Adding a background animation on the home page or high score screens was a cool little side project I did, which just adds something else to captivate interest. The animation creates small circles of varying sizes and colours. An example of what this animation can create is shown below:
+Adding a background animation on the home page or high score screens was a cool little side project I did, which just adds something else to captivate interest. The animation creates small circles of varying sizes and colours based on mouse movement. An example of what this animation can create is shown below:
 
 ![Capture7](https://user-images.githubusercontent.com/25237716/128274491-9a37d1bd-8275-4f37-9718-a0391a42b99d.JPG)
+
+## Duplicate High Score Glitch
+
+This was an interesting glitch that I found that frustrated me for too long. This was a glitch where the program would write the scores twice to the text file, and they would appear twice, as the user Jacob's score appears twice below. The solution to this glitch was to not call the updateHighScores method when the game ends - either by beating level 10 or losing all their lives.
+
+![Capture](https://user-images.githubusercontent.com/25237716/128453856-bbf49f98-955a-4345-86e5-4112fa0f24c2.JPG)
