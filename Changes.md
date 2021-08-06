@@ -12,7 +12,7 @@ Another first time user said that the intervals of the score timer were too fast
 
 One of my main struggles when creating this game was to make levels that were easy to implement, easy to play and fit with the theme. As such, a decent portion of my levels are text box input. My initial level 1 was a level which required the user to not touch the colour blue, but filled most of the screen up with the colour blue. The solution was to move the mouse around the outside of the game screen and across to the other side, and click the button to beat the level. The level was buggy, and new users said that the level was too hard to understand, and subsequently not appropriate for the first level, so I removed it. 
 
-Some of my levels were based off the Tricky Test game(the one mentioned in the Relevant Implications page), namely levels 1 and 7. All of my other levels were original ideas of mine. 
+Some of my levels were based off the Tricky Test game(the one mentioned in the Relevant Implications page), namely levels 1,7 and 10. All of my other levels were original ideas of mine. 
 
 ## scoreTimer intervals(scoring)
 
@@ -26,7 +26,7 @@ When I created levels 8,9 and 10, I decided that since they were higher up level
 
 ## Adding different high score lists based on difficulty
 
-Difficulty level is a huge part of this game, as it allows the user to have a harder/easier experience based on what they want. However, I did not think that it would be fair if there was a combined high score list, as users who play on Easy difficulty could top the scoreboard, as the scoring works the same throughout all difficulties. Therefore, I made different text files for each difficulty(all writing to the same listBox), and different buttons that the user can click to view the high scores for each difficulty(with my background animation):
+Difficulty level is a huge part of this game, as it allows the user to have a harder/easier experience based on what the user wants. However, I did not think that it would be fair if there was a combined high score list, as users who play on Easy difficulty would theoretically top the scoreboard, as the scoring works the same throughout all difficulties. Therefore, I made different text files for each difficulty(all writing to the same listBox), and different buttons that the user can click to view the high scores for each difficulty(with my background animation):
 
 ![High Score Difficulty Screen](https://user-images.githubusercontent.com/25237716/128254037-b64c05bd-b6fa-444e-801b-6912ac1910c5.JPG)
 
