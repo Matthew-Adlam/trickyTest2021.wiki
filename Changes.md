@@ -8,6 +8,8 @@ One user found a bug with the scores, that I was not properly resetting them aft
 
 Another first time user said that the intervals of the score timer were too fast(i.e. the user is not scoring enough points). I fixed this by changing the scoreTimer intervals to be higher. I go into more detail about this below in the scoreTimer intervals, which is an important set of changes for this project.
 
+Another user really liked the idea of lowering some of the later levels timers on harder difficulties. This was because it is yet another way of making the game progressively harder. The reason why they didn't think it would be a good idea on the earlier levels because the game needed to be easier at the start to keep people engaged in the game.
+
 ## Levels and Level Ideas
 
 One of my main struggles when creating this game was to make levels that were easy to implement, easy to play and fit with the theme. As such, a decent portion of my levels are text box input. My initial level 1 was a level which required the user to not touch the colour blue, but filled most of the screen up with the colour blue. The solution was to move the mouse around the outside of the game screen and across to the other side, and click the button to beat the level. The level was buggy, and new users said that the level was too hard to understand, and subsequently not appropriate for the first level, so I removed it. 
