@@ -8,7 +8,7 @@ One user found a bug with the scores, that I was not properly resetting them aft
 
 Another first time user said that the intervals of the score timer were too fast(i.e. the user is not scoring enough points). I fixed this by changing the scoreTimer intervals to be higher. I go into more detail about this below in the scoreTimer intervals, which is an important set of changes for this project.
 
-Another user really liked the idea of lowering some of the later levels timers on harder difficulties. This was because it is yet another way of making the game progressively harder. The reason why they didn't think it would be a good idea on the earlier levels because the game needed to be easier at the start to keep people engaged in the game.
+Another user really liked the idea of lowering some of the later levels timers on harder difficulties. This was because it is yet another way of making the game progressively harder. The reason why they didn't think it would be a good idea on the earlier levels because the game needed to be easier at the start to keep people engaged in the game. I ended up changing the intervals for levels 8 and 10, as they are later levels, and are relatively quick to complete.
 
 ## Levels and Level Ideas
 
